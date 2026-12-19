@@ -16,9 +16,10 @@ export default function PoliticaCookies() {
           </p>
 
           <p>
-            En determinadas ocasiones pueden emplearse cookies de terceros (por ejemplo, servicios de analítica) con fines
-            estrictamente estadísticos para entender cómo interactúan los visitantes con el sitio y así mejorar su rendimiento
-            y contenido. Estos datos se procesan de forma agregada y no identifican personalmente a los usuarios.
+            Si aceptás la medición publicitaria, utilizamos el píxel de OpenAI para conocer visitas y clics en enlaces de contacto
+            y medir el rendimiento de los anuncios de ChatGPT. El píxel puede usar cookies propias de atribución y reconocimiento
+            del navegador; también puede detectar y cifrar mediante hash datos de contacto compatibles para mejorar la medición.
+            La información se comunica a OpenAI con fines de medición.
           </p>
 
           <p>
@@ -27,9 +28,9 @@ export default function PoliticaCookies() {
           </p>
 
           <p>
-            Si desea mayor control sobre las cookies, revise las opciones de su navegador o las herramientas de gestión de cookies
-            que provean los servicios de terceros que se utilicen (por ejemplo, Google Analytics). El uso continuado del sitio
-            implica la aceptación de esta política.
+            La medición publicitaria es opcional y permanece desactivada hasta que la autorices. Podés aceptar, rechazar o cambiar
+            tu elección en cualquier momento desde «Preferencias de privacidad», en el pie del sitio. Rechazar la medición no limita
+            el acceso a nuestros servicios.
           </p>
 
           <div className="mt-6 text-center">

@@ -18,14 +18,16 @@ export default function PoliticaPrivacidad() {
 
           <p>
             InteliGENTE11 no vende ni alquila datos personales a terceros. Los datos únicamente se comparten cuando existe una
-            obligación legal o cuando resulte estrictamente necesario para la prestación de un servicio solicitado por el usuario
-            (por ejemplo, integraciones con proveedores que el usuario autoriza expresamente).
+            obligación legal, resulte necesario para prestar un servicio solicitado o el usuario autorice expresamente una finalidad
+            opcional, como la medición publicitaria descrita a continuación.
           </p>
 
           <p>
-            Con el fin de comprender y mejorar el uso del sitio, se podrán emplear herramientas de análisis que recogen datos
-            anónimos sobre el comportamiento de navegación. Estos datos se usan para optimizar la experiencia y no permiten
-            identificar personalmente al usuario.
+            Con tu autorización, el píxel de OpenAI permite medir visitas y clics de contacto y atribuirlos a anuncios de ChatGPT.
+            OpenAI puede recibir identificadores de atribución, datos técnicos de navegación y datos de contacto compatibles
+            transformados mediante hash por el píxel. No enviamos el contenido de tus mensajes de WhatsApp. Esta medición es
+            opcional: podés modificar tu consentimiento desde «Preferencias de privacidad» en el pie del sitio. Consultá la
+            <a href="/cookies" className="text-cyan-300 underline"> política de cookies</a> para más información.
           </p>
 
           <p>
@@ -35,8 +37,8 @@ export default function PoliticaPrivacidad() {
           </p>
 
           <p>
-            La utilización continuada del sitio supone la aceptación de esta Política de Privacidad. Para consultas específicas
-            sobre tratamiento de datos o para solicitar copias o modificaciones, contactanos a través del formulario del sitio.
+            La navegación no implica que aceptes la medición publicitaria opcional. Para consultas específicas sobre tratamiento
+            de datos o para solicitar copias o modificaciones, contactanos a través de los canales de contacto del sitio.
           </p>
 
           <div className="mt-6 text-center">
