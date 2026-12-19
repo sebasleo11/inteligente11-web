@@ -122,6 +122,7 @@ function Footer() {
               <a href="/privacidad" className="transition hover:text-cyan-300">Privacidad</a>
               <a href="/terminos" className="transition hover:text-cyan-300">Términos</a>
               <a href="/cookies" className="transition hover:text-cyan-300">Cookies</a>
+              <button type="button" data-openai-ads-settings className="transition hover:text-cyan-300 cursor-pointer">Preferencias de privacidad</button>
             </div>
           </div>
         </div>
